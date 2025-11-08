@@ -1,0 +1,74 @@
+.sidebar {
+    width: 240px;
+    background-color: #1a1825;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 20px;
+    border-right: 1px solid #333;
+  }
+  
+  .logo {
+    color: #a855f7;
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 30px;
+  }
+  
+  .create-btn {
+    background-color: #7c3aed;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    padding: 10px 20px;
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  
+  .create-btn:hover {
+    background-color: #6d28d9;
+  }
+  
+  .nav {
+    list-style: none;
+    padding: 0;
+    margin-top: 30px;
+  }
+  
+  .nav li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 16px;
+    padding: 8px;
+    border-radius: 8px;
+    cursor: pointer;
+    color: #ddd;
+    transition: background 0.2s;
+  }
+  
+  .nav li:hover {
+    background-color: #2d1b5a;
+  }
+  
+  .signin-btn {
+    margin-top: 30px;
+    background-color: transparent;
+    border: 1px solid #a855f7;
+    border-radius: 25px;
+    color: white;
+    padding: 10px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+  }
+  
+  .signin-btn:hover {
+    background-color: #4b267a;
+  }
+  
